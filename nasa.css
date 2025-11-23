@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  color: white;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  gap: 2rem;
+  border-bottom: 1px solid blue;
+  box-shadow: 1px 1px 10px blue;
+}
+
+header img {
+  max-width: 50px;
+}
+
+#main-picture {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  gap: 1rem;
+  /* border: 1px solid blue; */
+  max-width: 90vh;
+  margin: 20px auto;
+  border-radius: 20px;
+  box-shadow: 1px 1px 10px blue;
+}
+
+#main-picture img {
+  max-width: 400px;
+}
+
+#pictures-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+#pictures-container img {
+  max-width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  cursor: pointer;
+  border-radius: 10px;
+  box-shadow: 1px 1px 10px blue;
+}
+
+@media (min-width: 996px) {
+  #pictures-container {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
+#modal-window-container {
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 99;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  /* display: flex; */
+  justify-content: center;
+  align-items: center;
+  display: none;
+}
+
+#modal-window-content {
+  background-color: white;
+  color: black;
+  max-width: 90vh;
+  max-height: 90vh;
+  padding: 2rem;
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+#modal-window-content img {
+  max-width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+
+#close-window {
+  position: absolute;
+  top: 80px;
+  right: 0px;
+  background-color: white;
+  border: 1px solid blue;
+  color: blue;
+  font-size: 1.2rem;
+  border-radius: 20px;
+  cursor: pointer;
+  padding: 5px 20px;
+}
+
+#next {
+  position: fixed;
+  top: 500px;
+  right: 30px;
+  background-color: white;
+  border: 1px solid blue;
+  color: blue;
+  font-size: 1.2rem;
+  border-radius: 20px;
+  cursor: pointer;
+  padding: 5px 20px;
+}
+
+#prev {
+  position: fixed;
+  top: 500px;
+  left: 30px;
+  background-color: white;
+  border: 1px solid blue;
+  color: blue;
+  font-size: 1.2rem;
+  border-radius: 20px;
+  cursor: pointer;
+  padding: 5px 20px;
+}
+
+.title-gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.chart-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px;
+}
+
+.canvas-container {
+  background-color: white;
+  max-width: 1200px;
+  margin: 2rem auto;
+  border-radius: 10px;
+  box-shadow: 1px 1px 10px blue;
+  padding: 1rem;
+}

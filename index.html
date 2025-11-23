@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="nasa.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="nasa.js" defer></script>
+    <script
+      src="https://kit.fontawesome.com/ce31e98ec5.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <header>
+      <img src="img/favicon-192.png" alt="" />
+      <h1>Nasa Apod</h1>
+    </header>
+    <!-- Contenitore della foto del giorno -->
+    <section id="main-picture"></section>
+    <!-- Contenitore della gallery -->
+    <section class="title-gallery">
+      <h1>Gallery APOD</h1>
+    </section>
+    <section id="pictures-container"></section>
+    <section class="chart-container">
+      <div class="chart-title">
+        <h1>Dati ultimi 30 giorni da Marte</h1>
+      </div>
+      <div class="canvas-container">
+        <canvas id="myChart"></canvas>
+      </div>
+    </section>
+    <!--- Finestra modale -->
+    <div id="modal-window-container">
+      <div id="modal-window-content">
+        <button id="close-window"><i class="fa-solid fa-xmark"></i></button>
+        <button id="prev"><i class="fa-solid fa-circle-arrow-left"></i></button>
+        <button id="next">
+          <i class="fa-solid fa-circle-arrow-right"></i>
+        </button>
+        <h1 id="picture-title">title</h1>
+        <p id="picture-description">descr</p>
+        <img id="picture-image" />
+      </div>
+    </div>
+  </body>
+</html>
